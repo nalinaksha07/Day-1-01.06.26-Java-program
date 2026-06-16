@@ -1,0 +1,27 @@
+<html>
+  <body>
+    <button onclick="handleclick()">click me</button>
+    <h1 style="color: rgb(223, 129, 252)" id="res"></h1>
+    <script>
+      function handleclick() {
+        let x = 30;
+        if (x === 29) {
+          console.log("its alike:)");
+          document.getElementById("res").textContent = "its alike:)";
+        } else if (x >= 10 && x <= 50) {
+          document.getElementById("res").textContent = "between 10 and 50";
+          console.log("between 10 and 50");
+        } else if (x > 50 && x <= 100) {
+          document.getElementById("res").textContent = "between 50 and 100";
+          console.log("between 50 and 100");
+        } else if (x < 10) {
+          document.getElementById("res").textContent = "less than 10";
+          console.log("less than 10");
+        } else {
+          document.getElementById("res").textContent = "not alike :(";
+          console.log("not alike :(");
+        }
+      }
+    </script>
+  </body>
+</html>

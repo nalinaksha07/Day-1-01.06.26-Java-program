@@ -1,0 +1,26 @@
+<html>
+  <body>
+    <input type="number" id="num1" placeholder="Enter first number" />
+    <input type="number" id="num2" placeholder="Enter second number" />
+    <button onclick="add()">Add</button>
+    <h2 id="result"></h2>
+  </body>
+  <script>
+    function add() {
+      let n1 = document.getElementById("num1").value;
+      let n2 = document.getElementById("num2").value;
+      let sum = Number(n1) + Number(n2);
+      let check = 0;
+      while (sum > 0) {
+        check += sum % 10;
+      }
+      if (check % 2 == 0) {
+        console.log("Even :)");
+        document.getElementById("res").textContent = "Even:)";
+      } else {
+        document.getElementById("res").textContent = "Odd :(";
+        console.log("Odd :(");
+      }
+    }
+  </script>
+</html>

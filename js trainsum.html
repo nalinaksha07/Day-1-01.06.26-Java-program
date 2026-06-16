@@ -1,0 +1,49 @@
+<html>
+  <body>
+    <input type="number" id="Seat No:" placeholder="Enter seat no" />
+    <input type="number" id="Class No:" placeholder="Enter class no" />
+    <h1 id="Seat No"></h1>
+    <button onclick="train()">Click me :)</button>
+    <button ondblclick="trains()">click meee</button>
+    <script>
+      function train() {
+        let n = document.getElementById("Seat No:").value;
+        if (n % 8 == 7) {
+          console.log("Its sidelower:)");
+          document.getElementById("Seat No").textContent = "Its sidelower:)";
+        } else if (n % 8 == 8) {
+          console.log("Its sideupper:)");
+          document.getElementById("Seat No").textContent = "Its sideupper:)";
+        } else if (n % 8 == 1 || n % 8 == 4) {
+          console.log("Its lower:)");
+          document.getElementById("Seat No").textContent = "Its lower:)";
+        } else if (n % 8 == 2 || n % 8 == 5) {
+          console.log("Its middle:)");
+          document.getElementById("Seat No").textContent = "Its middle:)";
+        } else if (n % 8 == 1 || n % 8 == 4) {
+          console.log("Its upper:)");
+          document.getElementById("Seat No").textContent = "Its upper:)";
+        } else {
+          console.log("Invalid :(");
+          document.getElementById("Seat No").textContent = "Invalid :(";
+        }
+      }
+      function tarins() {
+        let n = document.getElementById("Seat No:").value;
+        if (n % 6 == 5) {
+          console.log("Its sidelower:)");
+          document.getElementById("Seat No").textContent = "Its sidelower:)";
+        } else if (n % 6 == 6) {
+          console.log("Its sideupper:)");
+          document.getElementById("Seat No").textContent = "Its sideupper:)";
+        } else if (n % 8 == 1 || n % 8 == 3) {
+          console.log("Its lower:)");
+          document.getElementById("Seat No").textContent = "Its lower:)";
+        } else if (n % 8 == 2 || n % 8 == 4) {
+          console.log("Its middle:)");
+          document.getElementById("Seat No").textContent = "Its middle:)";
+        }
+      }
+    </script>
+  </body>
+</html>
